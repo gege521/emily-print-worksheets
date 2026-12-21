@@ -1,22 +1,14 @@
 # Emily 打印练习单
 
-一年级英语 / 语数 A4 纸笔练习单，源自 Emily英语 与 Emily语数 两个学习 App 的打印模块，题目整理成可直接打印的 Markdown 表格（浏览器打开后打印，或复制到文档排版）。
+一年级英语 / 语数 A4 可打印 PDF，源自 Emily英语 与 Emily语数 两个学习 App 的打印模块。下载 PDF 直接打印，答案在最后一页。
 
-## 英语
-- `english/cvcWords-reading.md` CVC 自然拼读 50 词认读记忆表
-- `english/cvcWords-dictation.md` CVC 听写默写单（附答案）
-- `english/digraphWords-reading.md` 二合字母 20 词认读记忆表
-- `english/digraphWords-dictation.md` 二合字母听写默写单（附答案）
+- 英语-CVC自然拼读50词-认读表.pdf / 听写单.pdf
+- 英语-二合字母20词-认读表.pdf / 听写单.pdf
+- 数学-20以内加减法48题.pdf
+- 数学-100以内加减法48题.pdf
+- 数学-表内乘除法48题.pdf
+- 语文-看拼音写词24题.pdf
+- 语文-词语注音24题.pdf
+- 语文-课文背诵填空.pdf
 
-## 数学
-- `math/within20.md` 20 以内加减法 48 题（附答案）
-- `math/within100.md` 100 以内加减法 48 题（附答案）
-- `math/muldiv.md` 表内乘除法 48 题（附答案）
-
-## 语文
-- `chinese/pinyin-write.md` 看拼音写词 24 题（附答案）
-- `chinese/word-pinyin.md` 词语注音 24 题（附答案）
-- `chinese/poem-fill.md` 课文背诵填空（附答案）
-
-## 重新生成
-`python3 scripts/generate.py`（数学题为随机生成，改种子可换一套题）
+重新生成：`python3 make_pdf.py`（需 weasyprint；数学题改随机种子可换一套）
